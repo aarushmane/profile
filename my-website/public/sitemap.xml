@@ -2,62 +2,62 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/</loc>
+    <loc>http://localhost:1313/profile/</loc>
     <lastmod>2026-10-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/awards/</loc>
+    <loc>http://localhost:1313/profile/awards/</loc>
     <lastmod>2026-10-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/awards/hackharvard-nemo/</loc>
+    <loc>http://localhost:1313/profile/awards/hackharvard-nemo/</loc>
     <lastmod>2026-10-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/projects/nemo-pollution-source-investigation/</loc>
+    <loc>http://localhost:1313/profile/projects/nemo-pollution-source-investigation/</loc>
     <lastmod>2026-10-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/projects/argus-panoptes-chatbot/</loc>
+    <loc>http://localhost:1313/profile/projects/argus-panoptes-chatbot/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/projects/frc/</loc>
+    <loc>http://localhost:1313/profile/projects/frc/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/projects/medusa-2026-frc-robot/</loc>
+    <loc>http://localhost:1313/profile/projects/medusa-2026-frc-robot/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/projects/istart-valley-biopack-startup-pitch/</loc>
+    <loc>http://localhost:1313/profile/projects/istart-valley-biopack-startup-pitch/</loc>
     <lastmod>2025-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/projects/leonidas-2025-frc-robot/</loc>
+    <loc>http://localhost:1313/profile/projects/leonidas-2025-frc-robot/</loc>
     <lastmod>2025-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/projects/kronos-2024-frc-robot/</loc>
+    <loc>http://localhost:1313/profile/projects/kronos-2024-frc-robot/</loc>
     <lastmod>2024-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/awards/aime-qualifier/</loc>
+    <loc>http://localhost:1313/profile/awards/aime-qualifier/</loc>
   </url><url>
-    <loc>http://localhost:1313/education/princeton/</loc>
+    <loc>http://localhost:1313/profile/education/princeton/</loc>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>http://localhost:1313/profile/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/education/</loc>
+    <loc>http://localhost:1313/profile/education/</loc>
   </url><url>
-    <loc>http://localhost:1313/experience/</loc>
+    <loc>http://localhost:1313/profile/experience/</loc>
   </url><url>
-    <loc>http://localhost:1313/experience/ftc/</loc>
+    <loc>http://localhost:1313/profile/experience/ftc/</loc>
   </url><url>
-    <loc>http://localhost:1313/awards/championship-division/</loc>
+    <loc>http://localhost:1313/profile/awards/championship-division/</loc>
   </url><url>
-    <loc>http://localhost:1313/experience/frc/</loc>
+    <loc>http://localhost:1313/profile/experience/frc/</loc>
   </url><url>
-    <loc>http://localhost:1313/experience/gset/</loc>
+    <loc>http://localhost:1313/profile/experience/gset/</loc>
   </url><url>
-    <loc>http://localhost:1313/education/robbinsville/</loc>
+    <loc>http://localhost:1313/profile/education/robbinsville/</loc>
   </url><url>
-    <loc>http://localhost:1313/awards/innovation-control/</loc>
+    <loc>http://localhost:1313/profile/awards/innovation-control/</loc>
   </url><url>
-    <loc>http://localhost:1313/research/ieee-pid-control/</loc>
+    <loc>http://localhost:1313/profile/research/ieee-pid-control/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>http://localhost:1313/profile/tags/</loc>
   </url><url>
-    <loc>http://localhost:1313/volunteering/</loc>
+    <loc>http://localhost:1313/profile/volunteering/</loc>
   </url>
 </urlset>

@@ -6,10 +6,10 @@
     <meta name="description" content="{{ .Site.Params.description }}">
     <meta name="color-scheme" content="light dark">
     <title>{{ if .IsHome }}{{ .Site.Title }} | Portfolio{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
-    <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('am-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <script>document.documentElement.classList.add('js');{{ if .IsHome }}if(matchMedia('(min-width: 901px)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-3d');{{ end }}try{var t=localStorage.getItem('am-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Nanum+Pen+Script&display=swap">
     {{ $styles := resources.Get "css/main.css" | minify | fingerprint }}
     <link rel="stylesheet" href="{{ $styles.RelPermalink }}">
 </head>
@@ -19,8 +19,8 @@
     <div class="reading-progress" aria-hidden="true"></div>
     <header class="site-nav">
         <a class="brand" href="{{ $home }}" aria-label="Aarush Mane, home">
-            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 18C8 18 7 6 12 6s4 12 9 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="21" cy="18" r="2.4" fill="var(--accent)"/></svg></span>
-            <span class="brand-name">Aarush Mane</span>
+            <span class="brand-mark" aria-hidden="true">~/</span>
+            <span class="brand-name">aarush-mane</span>
         </a>
         <nav class="nav-links" aria-label="Main navigation">
             <a href="{{ $home }}#about">About</a>
@@ -49,7 +49,7 @@
     <footer class="site-footer">
         <div class="foot-top">
             <div class="foot-brand">
-                <a class="brand" href="{{ $home }}"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 18C8 18 7 6 12 6s4 12 9 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="21" cy="18" r="2.4" fill="var(--accent)"/></svg></span><span class="brand-name">Aarush Mane</span></a>
+                <a class="brand" href="{{ $home }}"><span class="brand-mark" aria-hidden="true">~/</span><span class="brand-name">aarush-mane</span></a>
                 <p>Software for things that move.</p>
             </div>
             <div class="foot-cols">
@@ -60,7 +60,9 @@
         </div>
         <div class="foot-end"><span>© {{ now.Year }} Aarush Mane</span><span>Computer Science · Princeton University</span><span class="foot-note">Robbinsville, NJ → Princeton, NJ</span></div>
     </footer>
-    <script src="{{ $home }}js/portfolio.js" defer></script>
-    {{ if .IsHome }}<script src="{{ $home }}js/work-gallery.js" defer></script>{{ end }}
+    {{/* scripts go through Hugo so their filenames carry a content hash, like the stylesheet: browsers always get the current code */}}
+    {{ if .IsHome }}{{ with resources.Get "js/vendor/anime.umd.min.js" | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}{{ end }}
+    {{ with resources.Get "js/portfolio.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
+    {{ if .IsHome }}{{ range slice "js/work-gallery.js" "js/lidar.js" }}{{ with resources.Get . | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}{{ end }}{{ end }}
 </body>
 </html>

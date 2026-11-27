@@ -1,0 +1,134 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.381Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/research/ieee-pid-control/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.394Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/projects/nemo-pollution-source-investigation/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.406Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/projects/frc/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.418Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/volunteering/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.430Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/projects/medusa-2026-frc-robot/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.441Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/projects/leonidas-2025-frc-robot/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.454Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/projects/kronos-2024-frc-robot/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.465Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/experience/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.477Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/projects/argus-panoptes-chatbot/index.html"
+        ],
+        "createdAt": "2026-11-26T23:29:13.488Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan of the same page reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/education/index.html"
+        ],
+        "createdAt": "2026-11-26T23:30:51.713Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/experience/ftc/index.html"
+        ],
+        "createdAt": "2026-11-26T23:30:51.726Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/projects/istart-valley-biopack-startup-pitch/index.html"
+        ],
+        "createdAt": "2026-11-26T23:30:51.739Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan reports no flat hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "my-website/public/awards/index.html"
+        ],
+        "createdAt": "2026-11-26T23:30:51.751Z",
+        "reason": "Claude: false positive, static scan could not resolve the /profile/-prefixed stylesheet so every heading read as 16px; rendered-URL scan reports no flat hierarchy"
+      }
+    ]
+  }
+}
